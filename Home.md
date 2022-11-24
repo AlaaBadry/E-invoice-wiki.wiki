@@ -4,7 +4,7 @@ E-invoicing is the exchange of an electronic invoice document between a supplier
 
 This Wiki lays out in detail all the steps needed for Creating E-invoice. 
 
-CONTENTS:
+### CONTENTS
 
-[How to code on the electronic billing system](https://www.youtube.com/watch?v=B65WCXMy0tE)
+* [How to code on the electronic billing system](https://www.youtube.com/watch?v=B65WCXMy0tE)
 
