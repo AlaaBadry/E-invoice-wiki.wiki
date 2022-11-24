@@ -12,6 +12,7 @@ This Wiki lays out in detail all the steps needed for Creating E-invoice.
 * [Adding Codes for the system and for the company](https://github.com/AlaaBadry/E-invoice-wiki/wiki/How-to-add-codes-to-the-system-and-also-for-company-information%3F).
 * [Adding item tax for the item](https://github.com/AlaaBadry/E-invoice-wiki/wiki/How-t-add-item-tax-for-the-item%3F).
 * [Sending E-invoices for Egyptian Tax Authority  ](https://github.com/AlaaBadry/E-invoice-wiki/wiki/How-to-send-E-invoices-for-the-Egyptian-tax-authority-%3F).
+* [Reports Format](https://github.com/AlaaBadry/E-invoice-wiki/wiki/Reports-Format)
 
 
 
