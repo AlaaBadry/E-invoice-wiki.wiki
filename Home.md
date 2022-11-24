@@ -6,5 +6,5 @@ This Wiki lays out in detail all the steps needed for Creating E-invoice.
 
 ### CONTENTS
 
-* [How to code on the electronic billing system](https://www.youtube.com/watch?v=B65WCXMy0tE)
+* [How to code on the electronic billing system]
 
